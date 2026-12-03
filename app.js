@@ -26,7 +26,7 @@
     imageWrap.append(image, zoom);
     const caption = document.createElement('span'); caption.className = 'scene-caption';
     const title = document.createElement('strong'); title.textContent = scene.title;
-    const condition = document.createElement('small'); condition.textContent = `${String(i + 1).padStart(2, '0')} / ${scene.condition === 'night' ? 'Dusk & night' : 'Day'}`;
+    const condition = document.createElement('small'); condition.textContent = scene.condition === 'night' ? 'Dusk & night' : 'Day';
     caption.append(title, condition); card.append(imageWrap, caption); gallery.append(card);
     card.addEventListener('click', () => {
       returnFocus = card; document.querySelector('#dialog-title').textContent = scene.title;
@@ -44,8 +44,8 @@
   dialog.addEventListener('close', () => { if (returnFocus) returnFocus.focus({ preventScroll: true }); });
   document.querySelector('#dialog-watch').addEventListener('click', () => playAt(11.7));
   const loops = {
-    inner: { label: 'CLOSED-LOOP INTERACTION', title: 'Act. Observe. Respond.', copy: 'Compose a scenario, execute the traffic state, synthesize camera observations, and receive the ego policy’s next action. Online actor control responds as the world evolves.', nodes: ['Scenario composition', 'Traffic execution', 'Ego-policy action', 'Video observations'] },
-    outer: { label: 'EXPERIENCE-GUIDED REFINEMENT', title: 'Assess. Remember. Refine.', copy: 'Assess reference and tested policies in separate matched rollouts. Store execution feedback and capability-gap evidence in experience memory to guide subsequent scenario construction.', nodes: ['Matched policy rollouts', 'Solvability assessment', 'Scenario refinement', 'Experience memory'] }
+    inner: { label: 'CLOSED-LOOP INTERACTION', title: 'Closed-loop interaction', copy: 'Compose a scenario, execute the traffic state, synthesize camera observations, and receive the ego policy’s next action. Online actor control responds as the world evolves.', nodes: ['Scenario composition', 'Traffic execution', 'Ego-policy action', 'Video observations'] },
+    outer: { label: 'EXPERIENCE-GUIDED REFINEMENT', title: 'Experience-guided refinement', copy: 'Assess reference and tested policies in separate matched rollouts. Store execution feedback and capability-gap evidence in experience memory to guide subsequent scenario construction.', nodes: ['Matched policy rollouts', 'Solvability assessment', 'Scenario refinement', 'Experience memory'] }
   };
   function showLoop(name) {
     const data = loops[name];

@@ -23,3 +23,7 @@
 ## DriveVerse 自有视觉
 
 继承最终宣传片的象牙白、陶土橙，以深绿文字与浅鼠尾草绿区块扩展网页层级。搭配大号无衬线项目名和少量衬线斜体；视频、真实案例与框架图构成内容主体。没有添加奖项、录用信息、虚构作者、机构或无效外链。
+
+## 2026-12-03 redesign
+
+Primary visual reference: https://depthcore-intelligence.github.io/report/ . Verified palette: ivory #FAF9F5, ink #141413, secondary ink #4A4944, clay #D97757. Adopted 680px reading columns, 1080px figure/table width, restrained serif headings and direct technical titles. Removed promotional slogans, colored italic headings and decorative section numbering. Research data, film, author omission and empty paper/code links retained. Anti-template guidance consulted: Anthropic frontend-design and Unslop by Damir Sokolovsky (https://github.com/heydamir/unslop, CC-BY-4.0). No third-party code or imagery copied.
