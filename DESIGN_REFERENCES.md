@@ -27,3 +27,7 @@
 ## 2026-12-03 redesign
 
 Primary visual reference: https://depthcore-intelligence.github.io/report/ . Verified palette: ivory #FAF9F5, ink #141413, secondary ink #4A4944, clay #D97757. Adopted 680px reading columns, 1080px figure/table width, restrained serif headings and direct technical titles. Removed promotional slogans, colored italic headings and decorative section numbering. Research data, film, author omission and empty paper/code links retained. Anti-template guidance consulted: Anthropic frontend-design and Unslop by Damir Sokolovsky (https://github.com/heydamir/unslop, CC-BY-4.0). No third-party code or imagery copied.
+
+## Narrative restructure
+
+DepthCore report was used for its problem → technical choice → visual evidence → measured results sequence. DriveVerse now follows problem → method → dynamic examples → reference-grounded evaluation → results and limitations. Removed repeated abstract, scale-stat strip, still-image filters/dialog, simplified flow cards, and static model thumbnails. Added playable excerpts from the unchanged final project film, with explicit provenance captions. Palette retained.

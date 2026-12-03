@@ -1,27 +1,7 @@
-# DriveVerse
+# DriveVerse project page
 
-Agentic Driving World Modeling for Generation, Simulation and Evaluation.
+Live site: https://gem-anfield.github.io/driveverse/
 
-Private staging repository for the project page. GitHub Pages is not enabled.
+Static research project page. Run `python preview.py` for local preview at http://127.0.0.1:8766.
 
-## Preview locally
-
-```sh
-python preview.py
-```
-
-Open http://127.0.0.1:8766 . Alternatively open `index.html` directly; the preview server supports reliable video chapter seeking.
-
-## Edit
-
-- `index.html`: research content and results.
-- `styles.css`: responsive styling.
-- `content.js`: paper/code links (currently empty) and gallery data.
-- `app.js`: interactive components.
-- `assets/`: final project film, figures and scene images.
-
-Authors are intentionally omitted. The paper PDF and internal review files are not included.
-
-## Publish later
-
-Change the repository visibility only when ready, then configure GitHub Pages with the main branch and root directory. Publishing the site makes its contents accessible on the web. Keeping this repository private and Pages disabled does not publish a website.
+Edit public resource links in `content.js`. Authors are temporarily omitted and paper/code links remain empty. Research figures and verified results are preserved. Example videos are excerpts from the final project film, not additional experiments.
